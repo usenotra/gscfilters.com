@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gscfilters.com/sitemap.xml
