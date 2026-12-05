@@ -128,3 +128,7 @@ footer a { color: var(--accent); text-underline-offset: .2em; }
 @media (max-width: 40rem) {
   .grid { grid-template-columns: 1fr; }
 }
+
+.footer-credit { display: inline-flex; align-items: center; gap: .5rem; }
+.footer-credit img { display: block; }
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1rem; margin-top: .75rem; }
