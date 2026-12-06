@@ -1,2 +1,4 @@
 /dist/
+/dist-ssr/
 /.wrangler/
+/node_modules/
