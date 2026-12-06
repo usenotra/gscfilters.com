@@ -4,9 +4,9 @@ export function FaqList() {
   return (
     <>
       {faq.map((item) => (
-        <details key={item.question}>
-          <summary>{item.question}</summary>
-          <p>{item.answer}</p>
+        <details className="border-b border-line px-1 py-4 first-of-type:border-t" key={item.question}>
+          <summary className="cursor-pointer font-semibold marker:text-brand">{item.question}</summary>
+          <p className="mt-[.55rem] text-soft">{item.answer}</p>
         </details>
       ))}
     </>

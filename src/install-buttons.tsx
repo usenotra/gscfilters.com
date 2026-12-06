@@ -15,7 +15,7 @@ const stores = [
 
 export function InstallButtons() {
   return (
-    <div className="install-buttons">
+    <div className="mt-7 flex flex-wrap justify-center gap-2">
       {stores.map((store) => (
         <Button
           key={store.href}

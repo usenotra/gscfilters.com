@@ -2,7 +2,7 @@ export const faq = [
   {
     question: "Where can I apply a saved filter?",
     answer:
-      "Use Apply in the extension popup to open the Performance report for the selected property with your filter applied. You can also find saved filters in the Page and Query filter dialogs.",
+      "Use Apply in the extension popup to open the Performance report for the selected property with your filter applied. A panel inside the Page and Query filter dialogs also lists your saved filters and saves the current expression under a name.",
   },
   {
     question: "Will applying a filter change my date range?",
@@ -11,6 +11,11 @@ export const faq = [
   {
     question: "Which properties appear in the dropdown?",
     answer: "The dropdown shows the properties you have opened in Google Search Console.",
+  },
+  {
+    question: "Can the extension build brand and non-brand filters?",
+    answer:
+      "The brand helper turns your brand names and their misspellings into a Brand filter and a Non-brand filter.",
   },
   {
     question: "Can I share my filters with a teammate?",
