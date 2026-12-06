@@ -15,12 +15,12 @@
   <meta property="og:image" content="https://gscfilters.com/images/saved-filters.webp">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="800">
-  <meta property="og:image:alt" content="The extension popup shows grouped saved filters, a property selector, and Apply buttons.">
+  <meta property="og:image:alt" content="The extension popup shows grouped saved filters, a property dropdown, and Apply buttons.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Search Console Saved Filters for Chrome and Firefox">
   <meta name="twitter:description" content="Save regex filters for Google Search Console, organize them in groups, and apply them to a property in one click.">
   <meta name="twitter:image" content="https://gscfilters.com/images/saved-filters.webp">
-  <meta name="twitter:image:alt" content="The extension popup shows grouped saved filters, a property selector, and Apply buttons.">
+  <meta name="twitter:image:alt" content="The extension popup shows grouped saved filters, a property dropdown, and Apply buttons.">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -36,39 +36,7 @@
       ]
     }
   </script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Where can I apply a saved filter?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Use Apply in the extension popup to open the Performance report for the selected property with your filter set. You can also find saved filters in the Page and Query filter dialogs."}
-        },
-        {
-          "@type": "Question",
-          "name": "Will applying a filter change my date range?",
-          "acceptedAnswer": {"@type": "Answer", "text": "The extension keeps your date range when you are already on the Performance report."}
-        },
-        {
-          "@type": "Question",
-          "name": "Which properties appear in the dropdown?",
-          "acceptedAnswer": {"@type": "Answer", "text": "The dropdown shows the properties you have opened in Google Search Console."}
-        },
-        {
-          "@type": "Question",
-          "name": "Can I share my filters with a teammate?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can export your filters and groups as a JSON file that a teammate can import."}
-        },
-        {
-          "@type": "Question",
-          "name": "Where are my filters stored?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Your filters stay in your browser’s sync storage. The extension makes no network requests of its own."}
-        }
-      ]
-    }
-  </script>
+  <!--faq-jsonld-->
 </head>
 <body>
   <main>
@@ -79,51 +47,50 @@
       <p class="lede">Save regex filters for Google Search Console, organize them in groups, and apply them to a property in one click.</p>
       <!--install-buttons-->
       <figure class="frame hero-image">
-        <img src="/images/saved-filters.webp" width="1280" height="800" alt="The extension popup shows grouped saved filters, a property selector, and Apply buttons.">
+        <img src="/images/saved-filters.webp" width="1280" height="800" alt="The extension popup shows grouped saved filters, a property dropdown, and Apply buttons.">
       </figure>
-    </section>
-    <section class="section" aria-labelledby="screenshots">
-      <h2 id="screenshots">Screenshots</h2>
-      <div class="grid">
-        <figure class="frame">
-          <a href="/images/property-picker.webp" aria-label="View the property dropdown screenshot at full size"><img src="/images/property-picker.webp" width="1280" height="800" loading="lazy" alt="The open property dropdown lists three Search Console properties and marks the one in the current tab."></a>
-          <figcaption>Property dropdown</figcaption>
-        </figure>
-        <figure class="frame">
-          <a href="/images/filter-menu.webp" aria-label="View the saved filter menu screenshot at full size"><img src="/images/filter-menu.webp" width="1280" height="800" loading="lazy" alt="The menu for a saved filter shows Copy regex, Edit, and Delete."></a>
-          <figcaption>Saved filter menu</figcaption>
-        </figure>
-        <figure class="frame">
-          <a href="/images/filter-editor.webp" aria-label="View the filter editor screenshot at full size"><img src="/images/filter-editor.webp" width="1280" height="800" loading="lazy" alt="The filter editor shows a Page filter named Pricing pages with /pricing in the expression field."></a>
-          <figcaption>Filter editor</figcaption>
-        </figure>
-        <figure class="frame">
-          <a href="/images/settings.webp" aria-label="View the settings screenshot at full size"><img src="/images/settings.webp" width="1280" height="800" loading="lazy" alt="The settings page shows a filter form beside the expanded Notra group and the collapsed SEO group."></a>
-          <figcaption>Settings and filter groups</figcaption>
-        </figure>
-      </div>
     </section>
     <section class="section" aria-labelledby="features">
       <h2 id="features">Features</h2>
-      <ul class="grid features">
-        <li><h3>Apply filters from the popup</h3><p>Choose a property and open its Performance report with a saved filter already applied.</p></li>
-        <li><h3>Organize filters in groups</h3><p>Keep filters by client, site, or topic, or start with the 26 regex filters in the SEO group.</p></li>
-        <li><h3>Save filters from Search Console</h3><p>Open the panel in a Page or Query filter dialog to reuse a filter or save the expression you just typed.</p></li>
-        <li><h3>Build brand and non-brand filters</h3><p>Enter your brand names and common misspellings to create both filters.</p></li>
+      <ul class="bento">
+        <li class="feature-card feature-card-wide">
+          <div class="feature-text">
+            <h3>Organize filters in groups</h3>
+            <p>Keep filters by client, site, or topic, or start with the 26 regex filters in the SEO group.</p>
+          </div>
+          <a class="feature-shot" href="/images/settings.webp" aria-label="View the settings screenshot at full size"><img src="/images/settings.webp" width="1280" height="800" loading="lazy" alt="The settings page shows a filter form beside the expanded Notra group and the collapsed SEO group."></a>
+        </li>
+        <li class="feature-card">
+          <div class="feature-text">
+            <h3>Apply filters from the popup</h3>
+            <p>Choose a property and open its Performance report with a saved filter already applied.</p>
+          </div>
+          <a class="feature-shot" href="/images/property-picker.webp" aria-label="View the property dropdown screenshot at full size"><img src="/images/property-picker.webp" width="1280" height="800" loading="lazy" alt="The open property dropdown lists three Search Console properties and marks the one in the current tab."></a>
+        </li>
+        <li class="feature-card">
+          <div class="feature-text">
+            <h3>Save filters from Search Console</h3>
+            <p>Open the panel in a Page or Query filter dialog to reuse a filter or save the expression you just typed.</p>
+          </div>
+          <a class="feature-shot" href="/images/filter-editor.webp" aria-label="View the filter editor screenshot at full size"><img src="/images/filter-editor.webp" width="1280" height="800" loading="lazy" alt="The filter editor shows a Page filter named Pricing pages with /pricing in the expression field."></a>
+        </li>
+        <li class="feature-card">
+          <div class="feature-text">
+            <h3>Build brand and non-brand filters</h3>
+            <p>Enter your brand names and common misspellings to create both filters.</p>
+          </div>
+          <a class="feature-shot" href="/images/filter-menu.webp" aria-label="View the saved filter menu screenshot at full size"><img src="/images/filter-menu.webp" width="1280" height="800" loading="lazy" alt="The menu for a saved filter shows Copy regex, Edit, and Delete."></a>
+        </li>
       </ul>
     </section>
     <section class="section faq" aria-labelledby="faq">
       <h2 id="faq">Frequently asked questions</h2>
-      <details><summary>Where can I apply a saved filter?</summary><p>Use Apply in the extension popup to open the Performance report for the selected property with your filter set. You can also find saved filters in the Page and Query filter dialogs.</p></details>
-      <details><summary>Will applying a filter change my date range?</summary><p>The extension keeps your date range when you are already on the Performance report.</p></details>
-      <details><summary>Which properties appear in the dropdown?</summary><p>The dropdown shows the properties you have opened in Google Search Console.</p></details>
-      <details><summary>Can I share my filters with a teammate?</summary><p>Yes. You can export your filters and groups as a JSON file that a teammate can import.</p></details>
-      <details><summary>Where are my filters stored?</summary><p>Your filters stay in your browser’s sync storage. The extension makes no network requests of its own.</p></details>
+      <!--faq-->
     </section>
   </main>
   <footer>
     <a class="footer-credit" href="https://www.usenotra.com">
-      <img src="/images/notra-logo.svg" width="32" height="32" alt="Notra">
+      <img src="/images/notra-logo.svg" width="20" height="20" alt="Notra">
       <span>Made by Notra</span>
     </a>
     <nav class="footer-legal" aria-label="Legal">
