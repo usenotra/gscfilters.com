@@ -38,65 +38,65 @@
   </script>
   <!--faq-jsonld-->
 </head>
-<body>
+<body class="bg-page font-sans text-ink antialiased">
   <main>
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-shader" id="hero-shader" aria-hidden="true"></div>
-      <img class="icon" src="/images/icon.png" width="56" height="56" alt="">
-      <h1 id="title">Search Console Saved Filters</h1>
-      <p class="lede">Save regex filters for Google Search Console, organize them in groups, and apply them to a property in one click.</p>
+    <section class="relative isolate m-[clamp(.75rem,2vw,1.5rem)] grid justify-items-center overflow-hidden rounded-3xl bg-tint bg-[radial-gradient(circle,var(--color-dots)_1px,transparent_1.2px)] bg-size-[8px_8px] bg-center px-3 pt-[clamp(3rem,7vw,6rem)] text-center min-[441px]:px-4" aria-labelledby="title">
+      <div class="absolute inset-0 -z-1 opacity-0 transition-opacity duration-600 ease-[ease] after:absolute after:inset-0 after:bg-[radial-gradient(60%_45%_at_50%_32%,var(--color-tint)_35%,transparent)] after:opacity-90 data-ready:opacity-100 motion-reduce:transition-none" id="hero-shader" aria-hidden="true"></div>
+      <img class="mb-5 block" src="/images/icon.png" width="56" height="56" alt="">
+      <h1 class="max-w-[62rem] font-display text-[clamp(2.4rem,6.6vw,4.75rem)] leading-[1.1] font-[650] tracking-[-.025em] text-balance" id="title">Search Console Saved Filters</h1>
+      <p class="mt-5 max-w-[38rem] text-[clamp(1rem,2vw,1.25rem)] text-pretty text-soft">Save regex filters for Google Search Console, organize them in groups, and apply them to a property in one click.</p>
       <!--install-buttons-->
-      <figure class="frame hero-image">
-        <img src="/images/saved-filters.webp" width="1280" height="800" alt="The extension popup shows grouped saved filters, a property dropdown, and Apply buttons.">
+      <figure class="mt-[clamp(2rem,5vw,3.75rem)] mb-[clamp(1rem,4vw,3rem)] w-[min(100%,48rem)] min-w-0 rounded-2xl border border-line bg-surface p-[.4rem] shadow-frame">
+        <img class="block h-auto w-full rounded-[.65rem]" src="/images/saved-filters.webp" width="1280" height="800" alt="The extension popup shows grouped saved filters, a property dropdown, and Apply buttons.">
       </figure>
     </section>
-    <section class="section" aria-labelledby="features">
-      <h2 id="features">Features</h2>
-      <ul class="bento">
-        <li class="feature-card feature-card-wide">
-          <div class="feature-text">
-            <h3>Organize filters in groups</h3>
-            <p>Keep filters by client, site, or topic, or start with the 26 regex filters in the SEO group.</p>
+    <section class="mx-auto my-[clamp(3.5rem,8vw,6rem)] w-[min(65rem,calc(100%-2rem))]" aria-labelledby="features">
+      <h2 class="mb-7 text-center font-display text-[clamp(1.9rem,4vw,2.75rem)] leading-[1.1] font-[650] tracking-[-.025em]" id="features">Features</h2>
+      <ul class="grid grid-cols-1 gap-5 min-[769px]:grid-cols-3">
+        <li class="flex min-w-0 flex-col overflow-hidden rounded-[13px] bg-feature px-7 pt-7 shadow-feature min-[769px]:col-span-3 min-[769px]:grid min-[769px]:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] min-[769px]:items-center min-[769px]:gap-8 min-[769px]:p-0 min-[769px]:pl-10">
+          <div>
+            <h3 class="text-[1.5625rem] leading-8 font-medium tracking-[-.015em]">Organize filters in groups</h3>
+            <p class="mt-[.55rem] text-soft">Keep filters by client, site, or topic, or start with the 26 regex filters in the SEO group.</p>
           </div>
-          <a class="feature-shot" href="/images/settings.webp" aria-label="View the settings screenshot at full size"><img src="/images/settings.webp" width="1280" height="800" loading="lazy" alt="The settings page shows a filter form beside the expanded Notra group and the collapsed SEO group."></a>
+          <div class="relative block flex-[1_0_auto] overflow-hidden mt-6 aspect-[16/10] rounded-t-xl shadow-[0_0_0_1px_var(--color-line)] min-[769px]:m-0 min-[769px]:rounded-none min-[769px]:shadow-none"><img class="block size-full scale-122 object-cover" src="/images/settings.webp" width="1280" height="800" loading="lazy" alt="The settings page shows a filter form beside the expanded Notra group and the collapsed SEO group."></div>
         </li>
-        <li class="feature-card">
-          <div class="feature-text">
-            <h3>Apply filters from the popup</h3>
-            <p>Choose a property and open its Performance report with a saved filter already applied.</p>
+        <li class="flex min-w-0 flex-col overflow-hidden rounded-[13px] bg-feature px-7 pt-7 shadow-feature min-[769px]:row-span-2 min-[769px]:grid min-[769px]:grid-rows-subgrid min-[769px]:gap-0">
+          <div>
+            <h3 class="text-lg leading-6 font-medium tracking-[-.015em]">Apply filters from the popup</h3>
+            <p class="mt-[.55rem] text-soft">Choose a property and open its Performance report with a saved filter already applied.</p>
           </div>
-          <a class="feature-shot" href="/images/property-picker.webp" aria-label="View the property dropdown screenshot at full size"><img src="/images/property-picker.webp" width="1280" height="800" loading="lazy" alt="The open property dropdown lists three Search Console properties and marks the one in the current tab."></a>
+          <div class="relative block flex-[1_0_auto] overflow-hidden mt-6 aspect-[16/11] rounded-t-xl shadow-[0_0_0_1px_var(--color-line)] mask-[linear-gradient(#000_65%,transparent)] min-[769px]:aspect-[4/5]"><img class="block size-full origin-[50%_36%] scale-200 object-cover min-[769px]:origin-[50%_42%] min-[769px]:scale-175" src="/images/property-picker.webp" width="1280" height="800" loading="lazy" alt="The open property dropdown lists three Search Console properties and marks the one in the current tab."></div>
         </li>
-        <li class="feature-card">
-          <div class="feature-text">
-            <h3>Save filters from Search Console</h3>
-            <p>Open the panel in a Page or Query filter dialog to reuse a filter or save the expression you just typed.</p>
+        <li class="flex min-w-0 flex-col overflow-hidden rounded-[13px] bg-feature px-7 pt-7 shadow-feature min-[769px]:row-span-2 min-[769px]:grid min-[769px]:grid-rows-subgrid min-[769px]:gap-0">
+          <div>
+            <h3 class="text-lg leading-6 font-medium tracking-[-.015em]">Check expressions before you save them</h3>
+            <p class="mt-[.55rem] text-soft">The editor warns you about lookarounds, backreferences, and expressions over 4,096 characters, which Search Console&#39;s RE2 engine rejects.</p>
           </div>
-          <a class="feature-shot" href="/images/filter-editor.webp" aria-label="View the filter editor screenshot at full size"><img src="/images/filter-editor.webp" width="1280" height="800" loading="lazy" alt="The filter editor shows a Page filter named Pricing pages with /pricing in the expression field."></a>
+          <div class="relative block flex-[1_0_auto] overflow-hidden mt-6 aspect-[16/11] rounded-t-xl shadow-[0_0_0_1px_var(--color-line)] mask-[linear-gradient(#000_65%,transparent)] min-[769px]:aspect-[4/5]"><img class="block size-full origin-[50%_36%] scale-200 object-cover min-[769px]:origin-[50%_42%] min-[769px]:scale-175" src="/images/filter-editor.webp" width="1280" height="800" loading="lazy" alt="The filter editor shows a Page filter named Pricing pages with /pricing in the expression field."></div>
         </li>
-        <li class="feature-card">
-          <div class="feature-text">
-            <h3>Build brand and non-brand filters</h3>
-            <p>Enter your brand names and common misspellings to create both filters.</p>
+        <li class="flex min-w-0 flex-col overflow-hidden rounded-[13px] bg-feature px-7 pt-7 shadow-feature min-[769px]:row-span-2 min-[769px]:grid min-[769px]:grid-rows-subgrid min-[769px]:gap-0">
+          <div>
+            <h3 class="text-lg leading-6 font-medium tracking-[-.015em]">Copy, edit, or delete a saved filter</h3>
+            <p class="mt-[.55rem] text-soft">Open the menu next to a saved filter to copy its regex, edit it, or delete it.</p>
           </div>
-          <a class="feature-shot" href="/images/filter-menu.webp" aria-label="View the saved filter menu screenshot at full size"><img src="/images/filter-menu.webp" width="1280" height="800" loading="lazy" alt="The menu for a saved filter shows Copy regex, Edit, and Delete."></a>
+          <div class="relative block flex-[1_0_auto] overflow-hidden mt-6 aspect-[16/11] rounded-t-xl shadow-[0_0_0_1px_var(--color-line)] mask-[linear-gradient(#000_65%,transparent)] min-[769px]:aspect-[4/5]"><img class="block size-full origin-[50%_36%] scale-200 object-cover min-[769px]:origin-[50%_42%] min-[769px]:scale-175" src="/images/filter-menu.webp" width="1280" height="800" loading="lazy" alt="The menu for a saved filter shows Copy regex, Edit, and Delete."></div>
         </li>
       </ul>
     </section>
-    <section class="section faq" aria-labelledby="faq">
-      <h2 id="faq">Frequently asked questions</h2>
+    <section class="mx-auto my-[clamp(3.5rem,8vw,6rem)] w-[min(65rem,calc(100%-2rem))] max-w-[46rem]" aria-labelledby="faq">
+      <h2 class="mb-7 text-center font-display text-[clamp(1.9rem,4vw,2.75rem)] leading-[1.1] font-[650] tracking-[-.025em]" id="faq">Frequently asked questions</h2>
       <!--faq-->
     </section>
   </main>
-  <footer>
-    <a class="footer-credit" href="https://www.usenotra.com">
-      <img src="/images/notra-logo.svg" width="20" height="20" alt="Notra">
+  <footer class="mx-auto flex w-[min(65rem,calc(100%-2rem))] items-center justify-between gap-x-6 gap-y-2 border-t border-line pt-5 pb-6 text-[.875rem] text-soft max-[400px]:gap-3 max-[400px]:text-[.8125rem]">
+    <a class="inline-flex items-center gap-2 hover:text-ink max-[400px]:gap-1.5" href="https://www.usenotra.com">
+      <img class="block rounded-[.3rem]" src="/images/notra-logo.svg" width="20" height="20" alt="Notra">
       <span>Made by Notra</span>
     </a>
-    <nav class="footer-legal" aria-label="Legal">
-      <a href="https://www.usenotra.com/privacy">Privacy</a>
-      <a href="https://www.usenotra.com/legal">Legal</a>
-      <a href="https://www.usenotra.com/terms">Terms</a>
+    <nav class="flex gap-4 max-[400px]:gap-2.5" aria-label="Legal">
+      <a class="hover:text-ink" href="https://www.usenotra.com/privacy">Privacy</a>
+      <a class="hover:text-ink" href="https://www.usenotra.com/legal">Legal</a>
+      <a class="hover:text-ink" href="https://www.usenotra.com/terms">Terms</a>
     </nav>
   </footer>
 </body>
