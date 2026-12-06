@@ -5,17 +5,17 @@
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.js",
     "dev": "vite",
     "typecheck": "tsc",
-    "deploy": "npx wrangler deploy"
+    "deploy": "wrangler deploy"
   },
   "type": "module",
   "dependencies": {
     "@base-ui/react": "^1.9.0",
+    "@paper-design/shaders": "0.0.84",
     "@paper-design/shaders-react": "^0.0.84",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "shadcn": "^4.24.1"
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
@@ -23,8 +23,10 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "shadcn": "4.24.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.1",
+    "wrangler": "4.171.0"
   }
 }

@@ -10,12 +10,16 @@ const LOADING_DOTS = [
   { bounce: "[animation-delay:280ms]", enter: "[animation-delay:150ms]" },
 ] as const;
 
+function prefersReducedMotion() {
+  return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
 function useLoadingSwap(loading: boolean) {
   const [previousLoading, setPreviousLoading] = useState(loading);
   const [isSwapping, setIsSwapping] = useState(false);
   if (loading !== previousLoading) {
     setPreviousLoading(loading);
-    setIsSwapping(true);
+    setIsSwapping(!prefersReducedMotion());
   }
   return { finishSwap: () => setIsSwapping(false), isSwapping };
 }

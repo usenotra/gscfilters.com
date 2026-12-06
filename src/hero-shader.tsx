@@ -1,5 +1,6 @@
+import type { PaperShaderElement } from "@paper-design/shaders";
 import { Dithering } from "@paper-design/shaders-react";
-import { useSyncExternalStore } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import { createRoot } from "react-dom/client";
 
 function useMediaQuery(query: string) {
@@ -16,12 +17,28 @@ function useMediaQuery(query: string) {
 function HeroShader({ onReady }: { onReady: () => void }) {
   const dark = useMediaQuery("(prefers-color-scheme: dark)");
   const reducedMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
+  const shaderRef = useRef<PaperShaderElement>(null);
+
+  useEffect(() => {
+    let frame = 0;
+    let attempts = 0;
+    const waitForFirstFrame = () => {
+      const canvas = shaderRef.current?.paperShaderMount?.canvasElement;
+      const context = canvas?.getContext("webgl2");
+      const drawn = canvas && context && !context.isContextLost() && canvas.width > 0;
+      if (drawn) {
+        frame = requestAnimationFrame(onReady);
+      } else if (attempts++ < 300) {
+        frame = requestAnimationFrame(waitForFirstFrame);
+      }
+    };
+    frame = requestAnimationFrame(waitForFirstFrame);
+    return () => cancelAnimationFrame(frame);
+  }, [onReady]);
 
   return (
     <Dithering
-      ref={(element) => {
-        if (element) onReady();
-      }}
+      ref={shaderRef}
       colorBack={dark ? "#2a2140" : "#f0e9fb"}
       colorFront={dark ? "#47377a" : "#d6c5f6"}
       shape="warp"
@@ -38,5 +55,6 @@ function HeroShader({ onReady }: { onReady: () => void }) {
 }
 
 export function mountHeroShader(host: HTMLElement) {
-  createRoot(host).render(<HeroShader onReady={() => host.setAttribute("data-ready", "")} />);
+  const onReady = () => host.setAttribute("data-ready", "");
+  createRoot(host).render(<HeroShader onReady={onReady} />);
 }
