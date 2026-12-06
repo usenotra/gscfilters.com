@@ -3,6 +3,7 @@
   "main": "./worker.mjs",
   "compatibility_date": "2026-12-05",
   "workers_dev": true,
+  "build": { "command": "npm run build" },
   "routes": [
     { "pattern": "gscfilters.com", "custom_domain": true },
     { "pattern": "www.gscfilters.com", "custom_domain": true }
