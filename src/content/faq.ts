@@ -1,0 +1,24 @@
+export const faq = [
+  {
+    question: "Where can I apply a saved filter?",
+    answer:
+      "Use Apply in the extension popup to open the Performance report for the selected property with your filter set. You can also find saved filters in the Page and Query filter dialogs.",
+  },
+  {
+    question: "Will applying a filter change my date range?",
+    answer: "The extension keeps your date range when you are already on the Performance report.",
+  },
+  {
+    question: "Which properties appear in the dropdown?",
+    answer: "The dropdown shows the properties you have opened in Google Search Console.",
+  },
+  {
+    question: "Can I share my filters with a teammate?",
+    answer: "Yes. You can export your filters and groups as a JSON file that a teammate can import.",
+  },
+  {
+    question: "Where are my filters stored?",
+    answer:
+      "Your filters stay in your browser’s sync storage. The extension makes no network requests of its own.",
+  },
+];

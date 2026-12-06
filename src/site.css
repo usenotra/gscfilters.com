@@ -24,6 +24,8 @@
   --dots: #8b5cf62b;
   --panel: linear-gradient(180deg, #fcfaff, #f1ebfa);
   --shadow: 0 2px 23px #0000001a, 0 1px 2px #0000000a;
+  --feature-bg: linear-gradient(180deg in oklab, oklab(95.1% .011 -.018 / 15%), oklab(93.7% .019 -.031 / 75%));
+  --feature-ring: #0a0d1408 0 1px 2px, #ececec 0 0 0 1px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -38,6 +40,8 @@
     --dots: #b693ff30;
     --panel: linear-gradient(180deg, #211c29, #262033);
     --shadow: 0 2px 23px #0005;
+    --feature-bg: linear-gradient(180deg, #c8b2ee0d, #c8b2ee1c);
+    --feature-ring: 0 0 0 1px #ffffff17;
   }
 }
 
@@ -133,25 +137,31 @@ h3 { font-size: 1.25rem; }
 .frame a { display: block; border-radius: .65rem; }
 .frame img { display: block; width: 100%; height: auto; border-radius: .65rem; }
 .section { width: min(65rem, calc(100% - 2rem)); margin: clamp(3.5rem, 8vw, 6rem) auto; }
-.showcase { display: grid; gap: clamp(2.5rem, 6vw, 4.5rem); margin: 0; padding: 0; list-style: none; }
-.showcase li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: clamp(1.5rem, 4vw, 3.5rem); }
-.showcase li:nth-child(even) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
-.showcase li:nth-child(even) .showcase-text { order: 1; }
-.showcase figure { margin: 0; }
-.showcase-text { padding: 1.5rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--panel); }
-.showcase-text p, details p { margin: .55rem 0 0; color: var(--soft); }
+.bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 0; padding: 0; list-style: none; }
+.feature-card { display: flex; flex-direction: column; min-width: 0; padding: 1.75rem 1.75rem 0; border-radius: 13px; background: var(--feature-bg); box-shadow: var(--feature-ring); overflow: hidden; }
+.feature-card h3 { font-family: Inter, system-ui, sans-serif; font-size: 1.125rem; font-weight: 500; line-height: 1.5rem; letter-spacing: -.015em; }
+.feature-text p, details p { margin: .55rem 0 0; color: var(--soft); }
+.feature-shot { display: block; position: relative; margin-top: 1.5rem; aspect-ratio: 4 / 5; overflow: hidden; border-radius: .75rem .75rem 0 0; box-shadow: 0 0 0 1px var(--line); -webkit-mask-image: linear-gradient(#000 65%, transparent); mask-image: linear-gradient(#000 65%, transparent); }
+.feature-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.75); transform-origin: 50% 42%; }
+.feature-card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: 2rem; padding: 0 0 0 2.5rem; }
+.feature-card-wide h3 { font-size: 1.5625rem; line-height: 2rem; }
+.feature-card-wide .feature-shot { margin: 0; aspect-ratio: 16 / 10; border-radius: 0; box-shadow: none; -webkit-mask-image: none; mask-image: none; }
+.feature-card-wide .feature-shot img { transform: scale(1.22); transform-origin: 50% 50%; }
 .faq { max-width: 46rem; }
 details { border-bottom: 1px solid var(--line); padding: 1rem .25rem; }
 details:first-of-type { border-top: 1px solid var(--line); }
 summary { font-weight: 600; cursor: pointer; }
 summary::marker { color: var(--brand); }
-footer { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: 1.25rem clamp(1rem, 3vw, 2rem); border-top: 1px solid var(--line); color: var(--soft); font-size: .875rem; }
+footer { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; width: min(65rem, calc(100% - 2rem)); margin: 0 auto; padding: 1.25rem 0 1.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .875rem; }
 footer a { color: inherit; text-decoration: none; }
 footer a:hover { color: var(--text); }
 
-@media (max-width: 40rem) {
-  .showcase li, .showcase li:nth-child(even) { grid-template-columns: 1fr; gap: 1rem; }
-  .showcase li:nth-child(even) .showcase-text { order: 0; }
+@media (max-width: 48rem) {
+  .bento { grid-template-columns: 1fr; }
+  .feature-card-wide { display: flex; padding: 1.75rem 1.75rem 0; }
+  .feature-card-wide .feature-shot { margin-top: 1.5rem; border-radius: .75rem .75rem 0 0; box-shadow: 0 0 0 1px var(--line); }
+  .feature-shot { aspect-ratio: 16 / 11; }
+  .feature-shot img { transform: scale(2); transform-origin: 50% 36%; }
 }
 
 .footer-credit { display: inline-flex; align-items: center; gap: .5rem; }
